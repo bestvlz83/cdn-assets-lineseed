@@ -1,0 +1,44 @@
+/* 1. Thin (เส้นบาง) */
+@font-face {
+    font-family: "line_seed_sans_th";
+    src: url("./LINESeedSansTH_W_Th.woff2") format("woff2");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 2. Regular (ตัวปกติ) */
+@font-face {
+    font-family: "line_seed_sans_th";
+    src: url("./LINESeedSansTH_W_Rg.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 3. Bold (ตัวหนา) */
+@font-face {
+    font-family: "line_seed_sans_th";
+    src: url("./LINESeedSansTH_W_Bd.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 4. ExtraBold (หนาพิเศษ) */
+@font-face {
+    font-family: "line_seed_sans_th";
+    src: url("./LINESeedSansTH_W_XBd.woff2") format("woff2");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* 5. Heavy (หนาสุด) */
+@font-face {
+    font-family: "line_seed_sans_th";
+    src: url("./LINESeedSansTH_W_He.woff2") format("woff2");
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
